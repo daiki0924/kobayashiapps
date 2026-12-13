@@ -73,6 +73,22 @@ export default function Home() {
             <Link href="/boxingscore/support">サポート</Link>
           </li>
         </ul>
+
+        <h3>買い物リスト</h3>
+        <p>
+          買い物リスト は、買う予定の商品をグループに分けて管理し、購入済みをチェックしながら買い物ができるアプリです。
+        </p>
+        <ul>
+          <li>
+            <Link href="/shoppinglist">買い物リスト の詳細</Link>
+          </li>
+          <li>
+            <Link href="/shoppinglist/privacy">プライバシーポリシー</Link>
+          </li>
+          <li>
+            <Link href="/shoppinglist/support">サポート</Link>
+          </li>
+        </ul>
       </section>
     </main>
   );
